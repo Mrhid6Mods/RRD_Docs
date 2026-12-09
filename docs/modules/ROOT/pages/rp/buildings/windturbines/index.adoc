@@ -117,7 +117,7 @@ Because these are player-facing config values, a server/save can tune how swingy
 == Tips
 * Placing both turbines in the center of their foundations is slightly too close.
 * *Build high.* A wind turbine on flat ground sits near the bottom of its power range. Placing it on tall pillars, a foundation stack, or a mountain top can multiply its output several times over toward the tier maximum.
-* *Spread them out.* A turbine stops producing the moment another turbine enters its circle, and when two overlap, *both* go to 0{nbsp}MW. Keep each turbine outside its neighbours' circles (roughly 30/56/80{nbsp}m for Mk1/Mk2/Mk3). Cricles can be viewed by pressing _R_.
+* *Spread them out.* A turbine stops producing the moment another turbine enters its circle, and when two overlap, *both* go to 0{nbsp}MW. Keep each turbine outside its neighbours' circles (roughly 30/56/80{nbsp}m for Mk1/Mk2/Mk3). Circles can be viewed by pressing _R_.
 * *Wind power is steady only if you want it to be.* With the wind-dependency setting off, output is constant and easy to plan around. With it on, expect it to rise and fall. Pair it with batteries/storage or a baseload generator.
 
 == See also
